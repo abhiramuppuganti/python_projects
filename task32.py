@@ -1,0 +1,9 @@
+a=16
+a+=4
+print("addition:",a)
+a-=3
+print("subtraction:",a)
+a*=2
+print("multiplication:",a)
+a/=4
+print("division:",a)
